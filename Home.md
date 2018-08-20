@@ -26,3 +26,4 @@ AIGraphs is intended to be a visual node editor for AI tools, the first availabl
     * Override the `InternalRun` method to run your child node and modify its result or do some extra work with it. 
     * See examples [`Inverter`](https://github.com/jlreymendez/AIGraphs/blob/master/BehaviorTree/Decorators/Inverter.cs), [`Succeeder`](https://github.com/jlreymendez/AIGraphs/blob/master/BehaviorTree/Decorators/Succeeder.cs), [`Debugger`](https://github.com/jlreymendez/AIGraphs/blob/master/BehaviorTree/Decorators/Debugger.cs).
 * Use your blackboard variables from tasks, checks and other types of nodes by using input ports and using the utility function `GetBlackboardValue` inherited from [`BTNode`](https://github.com/jlreymendez/AIGraphs/blob/master/BehaviorTree/Base/BTNode.cs).
+* Make your behavior trees modular using the Subtree nodes already implemented. This nodes never return the Running result allowing you to interrupt them from their parent trees.
